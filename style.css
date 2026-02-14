@@ -20,7 +20,7 @@
 .text{
     color: black;
     background-color: white;
-    font-size: 400%;
+    font-size: 150%;
     text-shadow: 2px 2px 2px blue;
     text-align: center;
 }
